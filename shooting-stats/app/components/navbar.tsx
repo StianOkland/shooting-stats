@@ -10,7 +10,7 @@ export default function Navbar() {
   const isMobile = useMediaQuery("(width <= 600px)");
 
   return (
-    <nav className="flex flex-wrap items-center p-5 justify-center">
+    <nav className="flex flex-wrap items-center p-5 justify-center bg-black">
       {isMobile && (
         <div className="absolute left-8" onClick={() => setOpenSideBar(true)}>
           <Menu size={30} />

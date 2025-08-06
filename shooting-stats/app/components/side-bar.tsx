@@ -1,5 +1,6 @@
 "use client";
 import { Home, Target, X } from "lucide-react";
+import Link from "next/link";
 
 interface SideBareProps {
   sideBareOpen: (value: boolean) => void;
@@ -16,14 +17,22 @@ export default function SideBare({
       >
         <X size={30} />
       </div>
-      <a className="flex flex-row gap-3 m-3 items-center" href="">
+      <Link
+        className="flex flex-row gap-3 m-3 items-center"
+        href="/"
+        onClick={() => closeSideBar(false)}
+      >
         <Home size={34} />
         <p className="text-2xl">Home</p>
-      </a>
-      <a className="flex flex-row gap-3 m-3 items-center" href="/stats">
+      </Link>
+      <Link
+        className="flex flex-row gap-3 m-3 items-center"
+        href="/stats"
+        onClick={() => closeSideBar(false)}
+      >
         <Target size={40} />
         <p className="text-2xl">Stats</p>
-      </a>
+      </Link>
     </div>
   );
 }
