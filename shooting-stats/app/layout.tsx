@@ -31,7 +31,7 @@ export default function RootLayout({
         <header className="w-full fixed top-0 right-0 z-50">
           <Navbar />
         </header>
-        <main className="pt-16">{children}</main>
+        <main className="pt-20">{children}</main>
       </body>
     </html>
   );

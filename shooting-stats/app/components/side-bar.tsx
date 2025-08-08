@@ -1,5 +1,5 @@
 "use client";
-import { Home, Target, X } from "lucide-react";
+import { Home, Target, UserRound, UserRoundPlus, X } from "lucide-react";
 import Link from "next/link";
 
 interface SideBareProps {
@@ -10,7 +10,7 @@ export default function SideBare({
   sideBareOpen: closeSideBar,
 }: SideBareProps) {
   return (
-    <div className="flex h-full min-h-screen absolute left-0 top-0 min-w-screen bg-gray-800 justify-center items-center flex-col">
+    <div className="flex h-full min-h-screen absolute left-0 top-0 min-w-screen bg-gray-800 justify-center p-10 flex-col">
       <div
         className="absolute left-8 top-6"
         onClick={() => closeSideBar(false)}
@@ -32,6 +32,22 @@ export default function SideBare({
       >
         <Target size={40} />
         <p className="text-2xl">Stats</p>
+      </Link>
+      <Link
+        className="flex flex-row gap-3 m-3 items-center"
+        href="/auth/login"
+        onClick={() => closeSideBar(false)}
+      >
+        <UserRound size={40} />
+        <p className="text-2xl">Log in</p>
+      </Link>
+      <Link
+        className="flex flex-row gap-3 m-3 items-center"
+        href="/auth/sign-up"
+        onClick={() => closeSideBar(false)}
+      >
+        <UserRoundPlus size={40} />
+        <p className="text-2xl">Sign up</p>
       </Link>
     </div>
   );
